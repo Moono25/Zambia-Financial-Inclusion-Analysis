@@ -1,3 +1,9 @@
+# ============================================================
+# PROJECT: Financial Inclusion in Zambia
+# SCRIPT: 05_exploratory_analysis.R
+# PURPOSE: Explore overlap between formal and informal inclusion
+# ============================================================
+
 #Libraries loaded
 library(dplyr)
 library(haven)
@@ -299,11 +305,6 @@ Overall_check <- read.csv(file.path(Dashboard_export_dir, "Dashboard_overall.csv
 
 print(Overall_check)
 
-# Saved cleaned EDA  dataset for later scripts
-saveRDS(
-  Finscope_EDA,
-  "C:/Users/user/Documents/DATA ANALYTICS/Zambia_Financial_Inclusion_Analysis/Data/Finscope_EDA.rds"
-)
 
 
 
