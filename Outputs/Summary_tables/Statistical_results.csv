@@ -1,0 +1,6 @@
+"Test","F_Statistic","Numerator_df","Denominator_df","P_value","Significance"
+"Residence and inclusion category",259.36,2.8078,2428.7329,2.2e-16,"Significant at 5%"
+"Sex and financial inclusion",22.3,2.8748,2486.7108,9.284e-14,"Significant at 5%"
+"Province and financial inclusion",23.15,21.256,18386.363,2.2e-16,"Significant at 5%"
+"Residence and formal financial inclusion",618.68,1,865,2.2e-16,"Significant at 5%"
+"Residence and informal financial inclusion",6.5381,1,865,0.01073,"Significant at 5%"
