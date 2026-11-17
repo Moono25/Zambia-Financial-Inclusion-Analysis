@@ -168,3 +168,86 @@ str(Finscope_EDA$Province)
 table(Finscope_EDA$inclusion_category, useNA = "ifany")
 
 file.exists(file.path(output_dir, "Dashboard_province.csv"))
+
+
+# ------------------------------------------------------------
+# 7. Provincial financial inclusion by residence
+# ------------------------------------------------------------
+
+Province_residence_weighted <- svytable(
+  ~Province + residence + inclusion_category,
+  design = Finscope_design
+)
+
+# Convert to a data frame
+Province_residence_summary <- as.data.frame(
+  Province_residence_weighted
+)
+
+# Rename columns
+names(Province_residence_summary) <- c(
+  "province_code",
+  "residence",
+  "inclusion_category",
+  "weighted_population"
+)
+
+# Calculate percentages within each province and residence
+Province_residence_summary <- Province_residence_summary %>%
+  group_by(province_code, residence) %>%
+  mutate(
+    percentage = weighted_population /
+      sum(weighted_population) * 100
+  ) %>%
+  ungroup()
+
+# Add province names
+Province_residence_summary <- Province_residence_summary %>%
+  mutate(
+    province = recode(
+      as.character(province_code),
+      "1" = "Central",
+      "2" = "Copperbelt",
+      "3" = "Eastern",
+      "4" = "Luapula",
+      "5" = "Lusaka",
+      "6" = "Muchinga",
+      "7" = "Northern",
+      "8" = "North Western",
+      "9" = "Southern",
+      "10" = "Western"
+    )
+  )
+
+# Arrange columns for Power BI
+Province_residence_summary <- Province_residence_summary %>%
+  select(
+    province,
+    province_code,
+    residence,
+    inclusion_category,
+    weighted_population,
+    percentage
+  )
+
+# Export
+write.csv(
+  Province_residence_summary,
+  file.path(output_dir, "Dashboard_province_residence.csv"),
+  row.names = FALSE
+)
+
+dim(Province_residence_summary)
+
+Province_residence_summary %>%
+  count(province, residence)
+
+Province_residence_summary %>%
+  group_by(province, residence) %>%
+  summarise(
+    total_percentage = sum(percentage),
+    .groups = "drop"
+  )
+
+sum(Province_residence_summary$weighted_population)
+

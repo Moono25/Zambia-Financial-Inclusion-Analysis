@@ -1,0 +1,5 @@
+"group_variable","group_value","Indicator","Estimate","Standard_error","Lower_95","Upper_95"
+"geography","Zambia","Overall_inclusion",69.4266320158882,0.86884666851742,67.7237238375065,71.12954019427
+"geography","Zambia","Formal_inclusion",61.300982758535,1.02315883284964,59.2956282956857,63.3063372213843
+"geography","Zambia","Informal_inclusion",32.2549230804673,0.694050556663162,30.8946089859576,33.6152371749771
+"geography","Zambia","Financial_exclusion",30.5733679841118,0.868846668517421,28.87045980573,32.2762761624935

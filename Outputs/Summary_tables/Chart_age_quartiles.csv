@@ -1,0 +1,9 @@
+"inclusion_category","residence","q1_age","median_age","q3_age","interquartile_range"
+"Neither","Rural",20,27,42,22
+"Formal only","Rural",22,29,42,20
+"Formal and Informal","Rural",24,32,43,19
+"Informal only","Rural",23,33,44,21
+"Formal and Informal","Urban",25,32,43,18
+"Formal only","Urban",22,29,40,18
+"Neither","Urban",18,23,38,20
+"Informal only","Urban",23,36,51,28

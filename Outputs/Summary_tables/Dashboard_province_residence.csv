@@ -1,0 +1,81 @@
+"province","province_code","residence","inclusion_category","weighted_population","percentage"
+"Central","1","Rural","Formal and Informal",142764.657803184,20.5700593055015
+"Copperbelt","2","Rural","Formal and Informal",51104.4834613783,20.4950970820025
+"Eastern","3","Rural","Formal and Informal",148157.495193292,17.6191525879357
+"Luapula","4","Rural","Formal and Informal",85942.464078361,17.5374075589579
+"Lusaka","5","Rural","Formal and Informal",54843.1278636857,23.9682240291435
+"Muchinga","6","Rural","Formal and Informal",71168.2589490481,16.5328093846898
+"Northern","7","Rural","Formal and Informal",103912.015884818,17.1631825219814
+"North Western","8","Rural","Formal and Informal",53262.8842747578,16.7646449109802
+"Southern","9","Rural","Formal and Informal",128152.177304188,17.1448750180739
+"Western","10","Rural","Formal and Informal",44366.9122761451,10.8562635378095
+"Central","1","Urban","Formal and Informal",96551.5355983853,36.3388694227666
+"Copperbelt","2","Urban","Formal and Informal",374664.926187747,27.4308059072509
+"Eastern","3","Urban","Formal and Informal",61727.5799872206,28.0394759569666
+"Luapula","4","Urban","Formal and Informal",37699.7285646796,23.9087900742309
+"Lusaka","5","Urban","Formal and Informal",604468.520171526,37.5424906428995
+"Muchinga","6","Urban","Formal and Informal",50432.5398563432,27.3621056347156
+"Northern","7","Urban","Formal and Informal",41862.9132141093,26.5473910370838
+"North Western","8","Urban","Formal and Informal",38914.6829000924,22.3477787388637
+"Southern","9","Urban","Formal and Informal",97107.6757546101,29.2769283065176
+"Western","10","Urban","Formal and Informal",14367.7685594368,24.8174526024582
+"Central","1","Rural","Formal only",215368.087349069,31.0310296501406
+"Copperbelt","2","Rural","Formal only",89943.5121464768,36.0712189710604
+"Eastern","3","Rural","Formal only",171662.523794025,20.4144123549815
+"Luapula","4","Rural","Formal only",109978.34002259,22.442165142894
+"Lusaka","5","Rural","Formal only",108684.842061967,47.4987978364048
+"Muchinga","6","Rural","Formal only",86726.8539699949,20.1471634460847
+"Northern","7","Rural","Formal only",122735.540806454,20.2722704478207
+"North Western","8","Rural","Formal only",84226.6879595523,26.5105905340356
+"Southern","9","Rural","Formal only",219263.448535655,29.3342220183476
+"Western","10","Rural","Formal only",61947.3781149425,15.1580767691544
+"Central","1","Urban","Formal only",112725.170706277,42.4261016002212
+"Copperbelt","2","Urban","Formal only",724413.27241119,53.0373634765861
+"Eastern","3","Urban","Formal only",118404.176514382,53.784565363923
+"Luapula","4","Urban","Formal only",79851.3201348423,50.6409070553046
+"Lusaka","5","Urban","Formal only",781093.226148173,48.5123445726815
+"Muchinga","6","Urban","Formal only",83658.10779107,45.3885921490384
+"Northern","7","Urban","Formal only",77495.3008597843,49.1436906203595
+"North Western","8","Urban","Formal only",99538.5601106891,57.1626324965757
+"Southern","9","Urban","Formal only",175495.496964864,52.9100201691633
+"Western","10","Urban","Formal only",22259.9678585817,38.4496517310445
+"Central","1","Rural","Informal only",53198.3316663092,7.66501215474712
+"Copperbelt","2","Rural","Informal only",22424.1261359218,8.99303957317391
+"Eastern","3","Rural","Informal only",158968.513603726,18.9048181072934
+"Luapula","4","Rural","Informal only",61409.9725282797,12.5313106618735
+"Lusaka","5","Rural","Informal only",10975.4661084852,4.79663434161334
+"Muchinga","6","Rural","Informal only",89344.3965424367,20.7552341372263
+"Northern","7","Rural","Informal only",102855.080742584,16.9886081899796
+"North Western","8","Rural","Informal only",31692.7141931782,9.97537228688187
+"Southern","9","Rural","Informal only",72270.7561277815,9.66876339784218
+"Western","10","Rural","Informal only",45908.9762329903,11.2335954693956
+"Central","1","Urban","Informal only",6886.64111052976,2.59190856495485
+"Copperbelt","2","Urban","Informal only",28093.1853043516,2.05682106740342
+"Eastern","3","Urban","Informal only",11192.8777659931,5.08431445188364
+"Luapula","4","Urban","Informal only",4338.20632796897,2.75124698089432
+"Lusaka","5","Urban","Informal only",47015.3743164473,2.9200432966249
+"Muchinga","6","Urban","Informal only",5574.65179961137,3.02451972183468
+"Northern","7","Urban","Informal only",4188.74533220299,2.65629531609553
+"North Western","8","Urban","Informal only",5669.54935649041,3.25588762712528
+"Southern","9","Urban","Informal only",12013.9490581778,3.62207747761617
+"Western","10","Urban","Informal only",1010.39145106008,1.74524957322917
+"Central","1","Rural","Neither",282709.983942994,40.7338988896107
+"Copperbelt","2","Rural","Neither",85877.6776590036,34.4406443737632
+"Eastern","3","Rural","Neither",362100.349288211,43.0616169497894
+"Luapula","4","Rural","Neither",232721.494719522,47.4891166362745
+"Lusaka","5","Rural","Neither",54312.5488173082,23.7363437928384
+"Muchinga","6","Rural","Neither",183227.31134971,42.5647930319992
+"Northern","7","Rural","Neither",275932.955596369,45.5759388402183
+"North Western","8","Rural","Neither",148527.301563085,46.7493922681023
+"Southern","9","Rural","Neither",327780.001829816,43.8521395657363
+"Western","10","Rural","Neither",256452.445066477,62.7520642236405
+"Central","1","Urban","Neither",49534.3397503171,18.6431204120573
+"Copperbelt","2","Urban","Neither",238683.222973973,17.4750095487595
+"Eastern","3","Urban","Neither",28820.6355011995,13.0916442272268
+"Luapula","4","Urban","Neither",35792.2020752368,22.6990558895702
+"Lusaka","5","Urban","Neither",177514.564332685,11.0251214877941
+"Muchinga","6","Urban","Neither",44649.9741273783,24.2247824944113
+"Northern","7","Urban","Neither",34144.2922714466,21.6526230264612
+"North Western","8","Urban","Neither",30009.4261176831,17.2337011374354
+"Southern","9","Urban","Neither",47069.5727346005,14.1909740467029
+"Western","10","Urban","Neither",20255.6809338991,34.9876460932681
